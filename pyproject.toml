@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-weather-impact-analysis"
+version = "0.1.0"
+description = "A modular course project for stock movement prediction with weather features"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=1.5",
+  "numpy>=1.23",
+  "matplotlib>=3.6",
+  "seaborn>=0.12",
+  "scipy>=1.10",
+  "scikit-learn>=1.2",
+  "statsmodels>=0.14",
+  "xgboost>=1.7",
+  "lightgbm>=4.0",
+  "tensorflow>=2.12",
+  "joblib>=1.2",
+  "huggingface_hub>=0.30"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
